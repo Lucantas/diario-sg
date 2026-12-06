@@ -1,0 +1,23 @@
+{
+  "generated_at": "2026-12-06T16:12:30.8742144Z",
+  "files": [
+    {
+      "name": "gazettes.csv.gz",
+      "rows": 5361,
+      "bytes": 371287,
+      "sha256": "264213bc37a318168c6910f7960d19f82a141b6554720c9c2e1ddc4c7a0e7240"
+    },
+    {
+      "name": "acts.csv.gz",
+      "rows": 164385,
+      "bytes": 59596468,
+      "sha256": "2fee8bae50b954d722bf6d4675673429ddce8de5c572ac4e0628e7d249b34546"
+    },
+    {
+      "name": "act_entities.csv.gz",
+      "rows": 151733,
+      "bytes": 3011440,
+      "sha256": "26db46c140de82b6f6d796f6c146189ab623732cc3bd44ec01686b86157c436b"
+    }
+  ]
+}
